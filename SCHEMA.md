@@ -74,7 +74,7 @@ An empty `claim_ids` revokes the whole document.
 
 Format: `<domain>.<control>`, lowercase, dot-separated. Adding or renaming a control is a versioned change to this file.
 
-Control IDs are stable once published. `rcm_ref` points at the Perihelion Validator Risk & Control Matrix, Solana, v2.0, an adaptation of the NORS Risk Control Matrix (NORS is credited as the source framework and does not endorse this adaptation). Controls marked "none" have no matrix source.
+Control IDs are stable once published. `rcm_ref` points at the the NORS Solana Risk & Control Matrix v2.0 (Perihelion edition), an adaptation of the NORS Risk Control Matrix (NORS is credited as the source framework and does not endorse this adaptation). Controls marked "none" have no matrix source.
 
 | id | rcm_ref | meaning | typical evidence | self-attestable |
 |---|---|---|---|---|
